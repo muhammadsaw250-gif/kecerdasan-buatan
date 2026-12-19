@@ -1,0 +1,11 @@
+a,b,jarak_km,tag,sumber
+UMMI,Alun-alun Sukabumi,1.6,arteri;pusat,Google Maps (diambil 19 Des 2026)
+UMMI,Pasar Pelita,2.1,arteri,Google Maps (diambil 19 Des 2026)
+UMMI,Stasiun Sukabumi,1.6,arteri,Google Maps (diambil 19 Des 2026)
+Alun-alun Sukabumi,Pasar Pelita,1.5,pusat,Google Maps (diambil 19 Des 2026)
+Alun-alun Sukabumi,Stasiun Sukabumi,1.7,pusat,Google Maps (diambil 19 Des 2026)
+Stasiun Sukabumi,Pasar Pelita,1.2,pusat,Google Maps (diambil 19 Des 2026)
+UMMI,Langit Selabintana,6.3,wisata;tanjakan,Google Maps (diambil 19 Des 2026)
+Alun-alun Sukabumi,Langit Selabintana,7.6,wisata;tanjakan,Google Maps (diambil 19 Des 2026)
+Langit Selabintana,Situ Gunung,21,wisata;tanjakan;sempit,Google Maps (diambil 19 Des 2026)
+UMMI,Situ Gunung,16,wisata;tanjakan;sempit,Google Maps (diambil 19 Des 2026)
